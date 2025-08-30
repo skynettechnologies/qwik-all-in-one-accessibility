@@ -1,0 +1,93 @@
+{
+  "name": "qwik-all-in-one-accessibility",
+  "version": "1.0.0",
+  "description": "Website accessibility widget for improving WCAG 2.0, 2.1, 2.2 and ADA compliance!",
+  "main": "./lib/index.qwik.mjs",
+  "qwik": "./lib/index.qwik.mjs",
+  "types": "./lib-types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./lib/index.qwik.mjs",
+      "require": "./lib/index.qwik.cjs",
+      "types": "./lib-types/index.d.ts"
+    }
+  },
+  "files": [
+    "lib",
+    "lib-types"
+  ],
+  "engines": {
+    "node": "^18.17.0 || ^20.3.0 || >=21.0.0"
+  },
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "build": "qwik build",
+    "build.lib": "vite build --mode lib",
+    "build.types": "tsc --emitDeclarationOnly",
+    "dev": "vite --mode ssr",
+    "dev.debug": "node --inspect-brk ./node_modules/vite/bin/vite.js --mode ssr --force",
+    "fmt": "prettier --write .",
+    "fmt.check": "prettier --check .",
+    "lint": "eslint \"src/**/*.ts*\"",
+    "release": "np",
+    "start": "vite --open --mode ssr",
+    "test": "echo \"No test specified\" && exit 0",
+    "qwik": "qwik"
+  },
+  "devDependencies": {
+    "@builder.io/qwik": "1.16.0",
+    "@eslint/js": "latest",
+    "@types/node": "20.19.0",
+    "eslint": "9.32.0",
+    "eslint-plugin-qwik": "1.16.0",
+    "globals": "16.3.0",
+    "np": "^8.0.4",
+    "prettier": "3.6.2",
+    "typescript": "5.4.5",
+    "typescript-eslint": "8.38.0",
+    "undici": "*",
+    "vite": "7.1.0",
+    "vite-tsconfig-paths": "^4.2.1",
+    "react-intl": "^7.1.6",
+    "react-bootstrap": "^2.10.9",
+    "prop-types": "^15.8.1",
+    "bootstrap": "^5.3.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sanity": "^4.2.0",
+    "styled-components": "^6.1.15",
+    "react-router-dom": "^7.2.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "18.0.11",
+    "@typescript-eslint/eslint-plugin": "^8.25.0",
+    "@typescript-eslint/parser": "^8.25.0",
+    "eslint-config-prettier": "^10.0.1",
+    "eslint-config-sanity": "^7.1.4",
+    "eslint-plugin-prettier": "^5.2.3",
+    "eslint-plugin-react": "^7.37.4",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "prettier-plugin-packagejson": "^2.5.8",
+    "@builder.io/qwik-react": "0.5.0"
+  },
+    "keywords": [
+    "All in One Accessibility",
+    "ADA",
+    "All in One Accessibility qwik",
+    "All in One Accessibility javascript",
+    "Qwik",
+    "Qwik Plugin All in One Accessibility",
+    "qwik-library",
+    "qwik-library-all-in-one-accessibility"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skynettechnologies/strapi-plugin-all-in-one-accessibility.git"
+  },
+  "bugs": {
+    "url": "https://github.com/skynettechnologies/strapi-plugin-all-in-one-accessibility/issues"
+  },
+  "homepage": "https://github.com/skynettechnologies/strapi-plugin-all-in-one-accessibility#readme",
+  "author": "Skynet Technologies USA LLC <developer3@skynettechnologies.com>"
+}
